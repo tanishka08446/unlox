@@ -1,0 +1,22 @@
+st.markdown("""
+    <style>
+    /* Change the main background */
+    .stApp {
+        background-color: #f4f6f9;
+    }
+    /* Style the search button */
+    div.stButton > button:first-child {
+        background-color: #0056b3;
+        color: white;
+        border-radius: 8px;
+        font-weight: bold;
+    }
+    /* Add a nice shadow to the match cards */
+    .css-1r6slb0 {
+        background-color: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    }
+    </style>
+    """, unsafe_allow_html=True)
